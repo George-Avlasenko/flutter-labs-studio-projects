@@ -1,0 +1,29 @@
+# Build artifacts
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/coverage/
+
+# Reference copies and IDE
+_reference/
+.idea/
+*.iml
+
+# Platform ephemeral
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+**/macos/Flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# Secrets / local Firebase config
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+
+# OS
+.DS_Store
+Thumbs.db
